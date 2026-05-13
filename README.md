@@ -1,4 +1,4 @@
-# 🫀 Cardiovascular Disease Prediction & Explainability
+#  Cardiovascular Disease Prediction & Explainability
  
 > **Intelligent prediction system using Machine Learning and Explainable AI (XAI)**
 > Final Master's Project — in collaboration with an Institut de Technologie Médicale, Tunisia
